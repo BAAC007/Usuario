@@ -10,7 +10,7 @@ El código genera una ventana emergente que pide ingresar el usuario. En este ca
 
     var nombreReal = "Bryan"; //variable definida n1
     var nombreFalso = window.prompt("Digite su Usuario");//variable definida n2
-    //console.log(nombre);
+    
 
 function usuario(){
 
