@@ -63,7 +63,7 @@ function usuario(){
                     const tiempoTranscurrido = Math.floor((end - Date.now())/ 1000);
                     if (tiempoTranscurrido > 0)
                     {
-                        console.log("Ha trancurrido ", tiempoTranscurrido, "segundos");
+                        console.log("Ha transcurrido ", tiempoTranscurrido, "segundos");
 
                         setTimeout(mostrarTiempoTranscurrido, 100);
                     }
