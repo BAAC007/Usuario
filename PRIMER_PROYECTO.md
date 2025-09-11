@@ -1,9 +1,15 @@
-# USUARIO
--Resumen
-Este es mi primer código y es solo ingresar su usuario. En este caso use mi nombre como usuario al ingresar incorrectamente el usuario 2 veces se activara una cuenta regresiva de 25 segundos para volver a intentar ingresar el usuario.
+## USUARIO
 
--Explicacion del codigo
-El código genera una ventana emergente que pide ingresar el usuario. En este caso "Bryan", si ha ingresado correctamente el usuario se imprimirá un mensaje que dirá "En efecto, usted es Bryan", en el caso contrario el código le dirá "Usuario Equivocado", después de mostrar este mensaje tendrá otra oportunidad de ingresar correctamente el usuario y en el caso de volver a ingresar incorrectamente el usuario se va a imprimir un mensaje que dirá "Usuario Equivocado" y le seguirá una cuenta regresiva de 25 segundo y al finalizar dicha cuenta regresiva se le dará oportunidad nuevamente de ingresar el usuario.
+#Introducción breve y contextualización
+El proyecto que les enseñare a continuación, voy a demostrar el uso de elementos de programas informáticos, Antes de detallar en un programa de una complejidad mayor, voy a demostrar la utilidad de los elementos constructivos que he usado para crear este programa.
+
+#Desarrollo detallado y preciso
+Para la creacion de este programa, debemos usar recursos como lo son: Docstrings, Variables, Comandos, Funciones, declaraciones condicionales, palabras claves, constantes, metodos y salidas por consola y mediante ventanas emergentes.
+
+#Para crear un programa intentamos que tenga los siguientes bloques:
+
+*
+
 
 ```tml
 <script>
