@@ -8,11 +8,23 @@ Para la creacion de este programa, debemos usar recursos como lo son: Docstrings
 
 #Para crear un programa intentamos que tenga los siguientes bloques:
 
-*
+* Dosctrings.
+* Declaración de Variables Globales.
+* Definición de Funciones
+* Definición de Palabras Claves.
+* Codigo de la Funcion Principal.
 
+#Como una demostración extensa de los conceptos que se acaban de explicar, a continuación se muestra un programa de ejemplo que ilustra el esquema anteriormente mencionado:
 
 ```tml
 <script>
+
+    /*
+        Programa de Introduccion de Usuario.
+        (c) 2025 Bryan Alejandro Avila Castro.
+        En este programa se ingresara un usuario que mientras falle,
+        aparecera un temporizador de 25 segundo para volver a ingresar su usuario.
+    */
 
     var nombreReal = "Bryan"; //variable definida n1
     var nombreFalso = window.prompt("Digite su Usuario");//variable definida n2
@@ -73,7 +85,12 @@ usuario();
 
 </script>
 ```
+#Conclusión breve 
+Usando la estructura que he hecho en base a los elementos anteriormente mencionados se hizo la creacion de la primera parte de este proyecto,
+que es posible que llegue a usar en algun momento, como complemento para un trabajo más complejo.
 
-#COMENTARIO
-
-La verdad este ha sido mi primer codigo, es algo basico pero de aquí puedo decir que empecé a hacer codigo por mi propia cuenta.
+#Respuesta del Proyecto:
+Lo primero que se mostrara en pantalla es una ventana emergente, la que se debera ingresar un usuario en este caso "Bryan" si se escribe correctamente
+se imprimira un mensaje que dirá "En efecto, usted es Usuario" y en el caso contrario otro mensaje indicando "Usuarion Equivocado", pero si el usuario 
+es escrito de manera erronea nuevamente se debera esperar un tiempo de 25 segundos hasta volver a ingresar el usuario y si vuelve a ingresar el usuario 
+esta vez correctamente, se imprimira un mensaje en la consola que dirá "Bienvenido Usuario".
