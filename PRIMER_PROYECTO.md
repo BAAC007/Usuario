@@ -1,14 +1,8 @@
-## USUARIO
-
-# Introducción breve y contextualización
-
 El proyecto que les enseñare a continuación, voy a demostrar el uso de elementos de programas informáticos, Antes de detallar en un programa de una complejidad mayor, voy a demostrar la utilidad de los elementos constructivos que he usado para crear este programa.
 
-# Desarrollo detallado y preciso
 
 Para la creacion de este programa, debemos usar recursos como lo son: Docstrings, Variables, Comandos, Funciones, declaraciones condicionales, palabras claves, constantes, metodos y salidas por consola y mediante ventanas emergentes.
 
-# Para crear un programa intentamos que tenga los siguientes bloques:
 
 * Dosctrings.
 * Declaración de Variables Globales.
@@ -16,7 +10,7 @@ Para la creacion de este programa, debemos usar recursos como lo son: Docstrings
 * Definición de Palabras Claves.
 * Codigo de la Funcion Principal.
 
-# Como una demostración extensa de los conceptos que se acaban de explicar, a continuación se muestra un programa de ejemplo que ilustra el esquema anteriormente mencionado:
+
 
 ```tml
 <script>
@@ -87,11 +81,10 @@ usuario();
 
 </script>
 ```
-# Conclusión breve 
 Usando la estructura que he hecho en base a los elementos anteriormente mencionados se hizo la creacion de la primera parte de este proyecto,
 que es posible que llegue a usar en algun momento, como complemento para un trabajo más complejo.
 
-# Respuesta del Proyecto:
+
 Lo primero que se mostrara en pantalla es una ventana emergente, la que se debera ingresar un usuario en este caso "Bryan" si se escribe correctamente
 se imprimira un mensaje que dirá "En efecto, usted es Usuario" y en el caso contrario otro mensaje indicando "Usuarion Equivocado", pero si el usuario 
 es escrito de manera erronea nuevamente se debera esperar un tiempo de 25 segundos hasta volver a ingresar el usuario y si vuelve a ingresar el usuario 
